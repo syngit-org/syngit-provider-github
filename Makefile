@@ -216,7 +216,7 @@ GOLANGCI_LINT_VERSION ?= v2.15.0
 # renovate: datasource=go depName=github.com/onsi/ginkgo/v2
 GINKGO_VERSION ?= v2.33.1
 # renovate: datasource=github-releases depName=cert-manager/cert-manager
-CERT_MANAGER_VERSION ?= v1.21.3
+CERT_MANAGER_VERSION ?= v1.22.0
 
 .PHONY: kustomize
 kustomize: $(KUSTOMIZE) ## Download kustomize locally if necessary.
